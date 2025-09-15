@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آموزشگاه ستاره نیلی - مرکز تخصصی آموزش زبان انگلیسی و کمپیوتر</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'vazir': ['Vazir', 'sans-serif']
+                    },
+                    colors: {
+                        'academy-blue': '#1e40af',
+                        'academy-light': '#3b82f6',
+                        'academy-dark': '#1e3a8a',
+                        'academy-sky': '#0ea5e9'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Vazir:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Vazir', sans-serif; }
+        .academy-gradient { background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); }
+        .hover-card { transition: all 0.3s ease; }
+        .hover-card:hover { transform: translateY(-5px); box-shadow: 0 20px 40px rgba(30, 64, 175, 0.15); }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-4 space-x-reverse">
+                    <div class="w-12 h-12 academy-gradient rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-xl">س</span>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold text-gray-800">آموزشگاه ستاره نیلی</h1>
+                        <p class="text-academy-blue text-sm">مرکز تخصصی آموزش انگلیسی و کمپیوتر</p>
+                    </div>
+                </div>
+                <nav class="hidden lg:flex space-x-8 space-x-reverse">
+                    <a href="#home" class="text-gray-700 hover:text-academy-blue font-medium transition-colors">صفحه اصلی</a>
+                    <a href="#about" class="text-gray-700 hover:text-academy-blue font-medium transition-colors">درباره ما</a>
+                    <a href="#courses" class="text-gray-700 hover:text-academy-blue font-medium transition-colors">دوره‌های آموزشی</a>
+                    <a href="#gallery" class="text-gray-700 hover:text-academy-blue font-medium transition-colors">گالری</a>
+                    <a href="#contact" class="text-gray-700 hover:text-academy-blue font-medium transition-colors">تماس با ما</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="academy-gradient text-white py-20">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-4xl mx-auto">
+                <h1 class="text-5xl font-bold mb-6">آموزشگاه ستاره نیلی</h1>
+                <h2 class="text-2xl font-medium mb-8 text-blue-100">مرکز تخصصی آموزش زبان انگلیسی و علوم کمپیوتر</h2>
+                <p class="text-lg mb-12 text-blue-100 leading-relaxed">
+                    با بیش از پانزده سال تجربه در زمینه آموزش، ما متعهد به ارائه بهترین کیفیت آموزشی در زبان انگلیسی و علوم کمپیوتر هستیم. 
+                    بیش از ۲۸۰۰ محصل کامیاب از آموزشگاه ما فارغ‌التحصیل شده‌اند.
+                </p>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-3xl mx-auto">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold mb-2">۱۵+</div>
+                        <div class="text-blue-200">سال تجربه</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold mb-2">۲۸۰۰+</div>
+                        <div class="text-blue-200">محصل فارغ‌التحصیل</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold mb-2">۹۵٪</div>
+                        <div class="text-blue-200">نرخ موفقیت</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-3xl font-bold mb-2">۱۵</div>
+                        <div class="text-blue-200">استاد مجرب</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">درباره آموزشگاه</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    آموزشگاه ستاره نیلی یکی از معتبرترین مراکز آموزشی در دایکندی محسوب می‌شود
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h3 class="text-2xl font-bold text-gray-800 mb-6">تاریخچه و رسالت</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        آموزشگاه ستاره نیلی در سال ۱۳۸۷ با هدف ارائه آموزش‌های با کیفیت در زمینه زبان انگلیسی و علوم کمپیوتر تأسیس شد. 
+                        طی این سال‌ها، ما توانسته‌ایم جایگاه ویژه‌ای در میان موسسات آموزشی دایکندی کسب کنیم.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        رسالت ما تربیت نیروهای متخصص و آماده‌سازی آنها برای ورود به بازار کار است. 
+                        ما معتقدیم که آموزش باکیفیت حق همه افراد جامعه است.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-4 space-x-reverse">
+                            <div class="w-2 h-2 bg-academy-blue rounded-full mt-3"></div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">کادر آموزشی مجرب</h4>
+                                <p class="text-gray-600">اساتید با سابقه تدریس در موسسات معتبر</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 space-x-reverse">
+                            <div class="w-2 h-2 bg-academy-blue rounded-full mt-3"></div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">برنامه‌های آموزشی مدرن</h4>
+                                <p class="text-gray-600">دوره‌های به‌روز و منطبق با نیازهای بازار کار</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start space-x-4 space-x-reverse">
+                            <div class="w-2 h-2 bg-academy-blue rounded-full mt-3"></div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">امکانات مناسب</h4>
+                                <p class="text-gray-600">صنف ‌های مجهز و محیط آموزشی استاندارد</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 rounded-lg p-8">
+                    <h3 class="text-2xl font-bold text-gray-800 mb-8 text-center">اهداف آموزشگاه</h3>
+                    <div class="space-y-6">
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <h4 class="font-semibold text-gray-800 mb-2">ارتقای سطح دانش</h4>
+                            <p class="text-gray-600">افزایش سطح دانش و مهارت‌های زبانی و کمپیوتری محصلان</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <h4 class="font-semibold text-gray-800 mb-2">آماده‌سازی برای بازار کار</h4>
+                            <p class="text-gray-600">تربیت نیروهای متخصص و آماده برای اشتغال</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-lg shadow-sm">
+                            <h4 class="font-semibold text-gray-800 mb-2">توسعه مهارت‌های عملی</h4>
+                            <p class="text-gray-600">تمرکز بر آموزش‌های کاربردی و عملی</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">دوره‌های آموزشی</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    برنامه‌های جامع و کاربردی برای تمامی سطوح
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- English Beginner -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover-card">
+                    <div class="academy-gradient p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">دوره مبتدی انگلیسی</h3>
+                        <p class="text-blue-100">شروع از پایه تا سطح متوسط</p>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>آموزش الفبا و تلفظ صحیح</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>واژگان پایه و ضروری</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>گرامر ابتدایی</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>مکالمات ساده روزمره</span>
+                            </li>
+                        </ul>
+                        <button onclick="openWhatsApp('سلام، می‌خواهم درباره دوره مبتدی انگلیسی اطلاعات بگیرم.')" class="w-full bg-academy-blue hover:bg-academy-dark text-white py-3 rounded-lg font-medium transition-colors">
+                            ثبت نام و مشاوره
+                        </button>
+                    </div>
+                </div>
+
+                <!-- English Intermediate -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover-card">
+                    <div class="academy-gradient p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">دوره متوسط انگلیسی</h3>
+                        <p class="text-blue-100">تقویت مهارت‌های چهارگانه</p>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>گرامر پیشرفته</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>مهارت نوشتاری</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>درک مطلب و خواندن</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>مکالمه روان</span>
+                            </li>
+                        </ul>
+                        <button onclick="openWhatsApp('سلام، می‌خواهم درباره دوره متوسط انگلیسی اطلاعات بگیرم.')" class="w-full bg-academy-blue hover:bg-academy-dark text-white py-3 rounded-lg font-medium transition-colors">
+                            ثبت نام و مشاوره
+                        </button>
+                    </div>
+                </div>
+
+                <!-- English Advanced -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover-card">
+                    <div class="academy-gradient p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">دوره پیشرفته انگلیسی</h3>
+                        <p class="text-blue-100">تسلط کامل بر زبان</p>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>انگلیسی تجاری و رسمی</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>ارائه و پرزنتیشن</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>نوشتن حرفه‌ای</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>آمادگی امتحانات بین‌المللی</span>
+                            </li>
+                        </ul>
+                        <button onclick="openWhatsApp('سلام، می‌خواهم درباره دوره پیشرفته انگلیسی اطلاعات بگیرم.')" class="w-full bg-academy-blue hover:bg-academy-dark text-white py-3 rounded-lg font-medium transition-colors">
+                            ثبت نام و مشاوره
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Windows Course -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover-card">
+                    <div class="academy-gradient p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">آموزش ویندوز</h3>
+                        <p class="text-blue-100">سیستم عامل ویندوز</p>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>آشنایی با محیط ویندوز</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>مدیریت فایل‌ها و پوشه‌ها</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>تنظیمات سیستم</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>نصب و حذف برنامه‌ها</span>
+                            </li>
+                        </ul>
+                        <button onclick="openWhatsApp('سلام، می‌خواهم درباره دوره آموزش ویندوز اطلاعات بگیرم.')" class="w-full bg-academy-blue hover:bg-academy-dark text-white py-3 rounded-lg font-medium transition-colors">
+                            ثبت نام و مشاوره
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Office Package -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover-card">
+                    <div class="academy-gradient p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">آفیس پکیج</h3>
+                        <p class="text-blue-100">ورد، اکسل، پاورپوینت</p>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>مایکروسافت ورد</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>مایکروسافت اکسل</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>مایکروسافت پاورپوینت</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>مایکروسافت اکسس</span>
+                            </li>
+                        </ul>
+                        <button onclick="openWhatsApp('سلام، می‌خواهم درباره دوره آفیس پکیج اطلاعات بگیرم.')" class="w-full bg-academy-blue hover:bg-academy-dark text-white py-3 rounded-lg font-medium transition-colors">
+                            ثبت نام و مشاوره
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Complete Package -->
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden hover-card border-2 border-academy-blue">
+                    <div class="academy-gradient p-6 text-white">
+                        <h3 class="text-xl font-bold mb-2">بسته جامع</h3>
+                        <p class="text-blue-100">انگلیسی + کمپیوتر</p>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-3 mb-6">
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>تمام دوره‌های انگلیسی</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>ویندوز و آفیس پکیج</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>تخفیف ویژه ۳۰٪</span>
+                            </li>
+                            <li class="flex items-center space-x-3 space-x-reverse">
+                                <div class="w-2 h-2 bg-academy-blue rounded-full"></div>
+                                <span>گواهینامه معتبر</span>
+                            </li>
+                        </ul>
+                        <button onclick="openWhatsApp('سلام، می‌خواهم درباره بسته جامع آموزشی اطلاعات بگیرم.')" class="w-full bg-academy-blue hover:bg-academy-dark text-white py-3 rounded-lg font-medium transition-colors">
+                            ثبت نام ویژه
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-800 mb-6">گالری تصاویر</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    نگاهی به محیط آموزشی و فعالیت‌های آموزشگاه
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-100 rounded-lg overflow-hidden hover-card">
+                    <div class="h-64 bg-gray-200 flex items-center justify-center">
+                        <img src="https://scontent.fkbl5-1.fna.fbcdn.net/v/t39.30808-6/518310902_1325317602928577_286489497737053553_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_A4ZLkh3n-kQ7kNvwEYdacb&_nc_oc=Adkxaua3AiCQRJrXce75H80yUhur0vDJzDw9HaFsldepqwiuBcMrFMTS2WypAbkeCyg&_nc_zt=23&_nc_ht=scontent.fkbl5-1.fna&_nc_gid=Z4YjVtloQ1bJfplWH0kpdA&oh=00_AfaNp9NVjEjb0BucZ56OOliWYrAq9j3TWOwgBjq5OLEz3A&oe=68CDC3F7" alt="صنف  انگلیسی" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full items-center justify-center bg-gray-200">
+                            <span class="text-gray-500">صنف  انگلیسی</span>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800">صنف  انگلیسی</h3>
+                        <p class="text-gray-600 text-sm">محیط آموزشی مدرن</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-100 rounded-lg overflow-hidden hover-card">
+                    <div class="h-64 bg-gray-200 flex items-center justify-center">
+                        <img src="https://scontent.fkbl5-1.fna.fbcdn.net/v/t39.30808-6/503835117_1289717819821889_3555623601988802301_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0BhY1AIaw5YQ7kNvwFuYxpr&_nc_oc=AdnsxYSPpyJINF1ytT4NjCWfs21LRvXjnXeyfECbSiANCx5pr-dGmT9NS2_jy-nVamo&_nc_zt=23&_nc_ht=scontent.fkbl5-1.fna&_nc_gid=azizeyVZ5kniMQWybAYPuQ&oh=00_Afb475QrBD1xyArc-wZlZMOCvO_xSDsGFCsDJ-y7bSCsWQ&oe=68CDC363" alt="آزمایشگاه کمپیوتر" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full items-center justify-center bg-gray-200">
+                            <span class="text-gray-500">آزمایشگاه کمپیوتر</span>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800"> کمپیوتر</h3>
+                        <p class="text-gray-600 text-sm">تجهیزات مدرن</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-100 rounded-lg overflow-hidden hover-card">
+                    <div class="h-64 bg-gray-200 flex items-center justify-center">
+                        <img src="https://scontent.fkbl5-1.fna.fbcdn.net/v/t39.30808-6/519541858_1325308902929447_4108044395842449430_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=cAaXWMla-LYQ7kNvwFx78q_&_nc_oc=AdkwnNXmiPWt6B_v8SImRhPq4dlll64uxQJ8doxyxGF83EHM_jd3PbPOGcAQVv5x2ec&_nc_zt=23&_nc_ht=scontent.fkbl5-1.fna&_nc_gid=RMUHjxniwLD14L5a5067Tg&oh=00_Afb6yf-Fc5ynQuKK4t60auHVNBAGR-mFquAZyij94FO63Q&oe=68CDD592" alt="صنف  گروهی" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full items-center justify-center bg-gray-200">
+                            <span class="text-gray-500">صنف  گروهی</span>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800">صنف  گروهی</h3>
+                        <p class="text-gray-600 text-sm">آموزش تعاملی</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-100 rounded-lg overflow-hidden hover-card">
+                    <div class="h-64 bg-gray-200 flex items-center justify-center">
+                        <img src="https://scontent.fkbl5-1.fna.fbcdn.net/v/t39.30808-6/491852857_1246904410769897_8846342576871121841_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=d_3_Rag7ncsQ7kNvwEjTfgs&_nc_oc=Adn_mD8U9vwTN5KfgfAjZFYV0la1qk7L6PbY1zKUBcboZEhLh__ij5mSGQkGc60c320&_nc_zt=23&_nc_ht=scontent.fkbl5-1.fna&_nc_gid=cQbRAv4EvJSbt-J8ULGT_Q&oh=00_AfYfLOn931tDM5b5dOdmnCKoP2u7HchHbuVkWyHRRe-0KA&oe=68CD9DA0" alt="کتابخانه" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full items-center justify-center bg-gray-200">
+                            <span class="text-gray-500">نمای ساختمان</span>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800">نمای ساختمان</h3>
+                        <p class="text-gray-600 text-sm">محیط ارام</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-100 rounded-lg overflow-hidden hover-card">
+                    <div class="h-64 bg-gray-200 flex items-center justify-center">
+                        <img src="https://scontent.fkbl5-1.fna.fbcdn.net/v/t39.30808-6/497807945_1273771874749817_9204116979106184285_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=HvubUY_tJ1IQ7kNvwGzkiQh&_nc_oc=AdlCj9GK1QlmRkLseq22SfCIzzaNZ3vbixuQhKBactCkyT0riuR4-T1qckT3Pqd63hg&_nc_zt=23&_nc_ht=scontent.fkbl5-1.fna&_nc_gid=t3YLque37MRgrtjd9KMzkg&oh=00_AfaEr4aUETJlGTRKLQMZjLI4rPyjeio9i6vSAC_1qL_Qcg&oe=68CDB902" alt="مراسم فارغ‌التحصیلی" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full items-center justify-center bg-gray-200">
+                            <span class="text-gray-500">مراسم فارغ‌التحصیلی</span>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800">مراسم فارغ‌التحصیلی</h3>
+                        <p class="text-gray-600 text-sm">جشن کامیابی</p>
+                    </div>
+                </div>
+
+                <div class="bg-gray-100 rounded-lg overflow-hidden hover-card">
+                    <div class="h-64 bg-gray-200 flex items-center justify-center">
+                        <img src="https://scontent.fkbl5-1.fna.fbcdn.net/v/t39.30808-6/495174595_1261978799262458_2369577772327726485_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=GrCnjuy0ZsYQ7kNvwFp-PWU&_nc_oc=AdkjsuhH1sbFDvuEDzi25RbriKp29PnBQxEnjKtA-f7m12F-1aivLbs5UO-QsFRlznc&_nc_zt=23&_nc_ht=scontent.fkbl5-1.fna&_nc_gid=9jrCEyLODabQ5ZhEo1jq4A&oh=00_Afay9YZjII2Y5weIcqtt-SUYihnprg7a7JtxHaFQ8u5YlQ&oe=68CDBC12" alt="صنف  پیشرفته" class="w-full h-full object-cover" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        <div class="hidden w-full h-full items-center justify-center bg-gray-200">
+                            <span class="text-gray-500">صنف  پیشرفته</span>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h3 class="font-semibold text-gray-800">صنف  پیشرفته</h3>
+                        <p class="text-gray-600 text-sm">آموزش تخصصی</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 academy-gradient text-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-6">ارتباط با آموزشگاه</h2>
+                <p class="text-xl text-blue-100">برای کسب اطلاعات بیشتر و ثبت نام با ما در تماس باشید</p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div>
+                    <h3 class="text-2xl font-bold mb-8">اطلاعات تماس</h3>
+                    <div class="space-y-6">
+                        <div class="bg-white/10 backdrop-blur-sm rounded-lg p-6">
+                            <h4 class="font-semibold text-lg mb-2">شماره تماس</h4>
+                            <p class="text-2xl font-bold">۰۷۷۱۹۱۷۲۷۵</p>
+                        </div>
+                        
+                        <div class="bg-white/10 backdrop-blur-sm rounded-lg p-6">
+                            <h4 class="font-semibold text-lg mb-2">آدرس</h4>
+                            <p class="text-blue-100">نیلی دایکندی ، افغانستان</p>
+                        </div>
+                        
+                        <div class="bg-white/10 backdrop-blur-sm rounded-lg p-6">
+                            <h4 class="font-semibold text-lg mb-2">ساعات کاری</h4>
+                            <p class="text-blue-100">شنبه تا پنج‌شنبه: ۸ صبح تا ۸ شب</p>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-8">
+                        <button onclick="openWhatsApp('سلام، می‌خواهم با آموزشگاه ستاره نیلی صحبت کنم.')" class="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-lg font-semibold text-lg w-full transition-colors">
+                            تماس از طریق واتساپ
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-sm rounded-lg p-8">
+                    <h3 class="text-2xl font-bold mb-6">درخواست مشاوره</h3>
+                    <form onsubmit="submitForm(event)" class="space-y-6">
+                        <div>
+                            <input type="text" placeholder="نام و نام خانوادگی" required class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-white/50">
+                        </div>
+                        <div>
+                            <input type="tel" placeholder="شماره تماس" required class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-white/50">
+                        </div>
+                        <div>
+                            <select required class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white focus:outline-none focus:ring-2 focus:ring-white/50">
+                                <option value="" class="text-gray-800">دوره مورد علاقه</option>
+                                <option value="beginner" class="text-gray-800">انگلیسی مبتدی</option>
+                                <option value="intermediate" class="text-gray-800">انگلیسی متوسط</option>
+                                <option value="advanced" class="text-gray-800">انگلیسی پیشرفته</option>
+                                <option value="windows" class="text-gray-800">آموزش ویندوز</option>
+                                <option value="office" class="text-gray-800">آفیس پکیج</option>
+                                <option value="complete" class="text-gray-800">بسته کامل</option>
+                            </select>
+                        </div>
+                        <div>
+                            <textarea placeholder="پیام (اختیاری)" rows="4" class="w-full px-4 py-3 rounded-lg bg-white/20 border border-white/30 text-white placeholder-white/70 focus:outline-none focus:ring-2 focus:ring-white/50 resize-none"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-white text-academy-blue py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors">
+                            ارسال درخواست
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-4 space-x-reverse mb-6">
+                        <div class="w-12 h-12 academy-gradient rounded-lg flex items-center justify-center">
+                            <span class="text-white font-bold text-xl">س</span>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold">آموزشگاه ستاره نیلی</h3>
+                            <p class="text-gray-400">مرکز آموزش انگلیسی و کمپیوتر</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        بیش از پانزده سال تجربه در آموزش زبان انگلیسی و علوم کمپیوتر در نیلی دایکندی ، افغانستان.
+                    </p>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">دوره‌های آموزشی</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>انگلیسی مبتدی</li>
+                        <li>انگلیسی متوسط</li>
+                        <li>انگلیسی پیشرفته</li>
+                        <li>آموزش ویندوز</li>
+                        <li>آفیس پکیج</li>
+                        <li>بسته کامل</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">اطلاعات تماس</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p>تلفن: +93 77 191 7275</p>
+                        <p>آدرس: نیلی دایکندی ، افغانستان</p>
+                        <p>ساعات کاری: شنبه تا پنج‌شنبه</p>
+                        <p>۸ صبح تا ۸ شب</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p class="text-gray-400">
+                 
+                    حق نشر ۲۰۲۴ آموزشگاه ستاره نیلی - تمامی حقوق محفوظ است
+                    </p>
+                    طراح: علی محمد کریمی
+                
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // WhatsApp function
+        function openWhatsApp(message) {
+            const phoneNumber = '93764000231';
+            const encodedMessage = encodeURIComponent(message);
+            const whatsappURL = `https://wa.me/${0093771917275}?text=${encodedMessage}`;
+            window.open(whatsappURL, '_blank');
+        }
+
+        // Form submission
+        function submitForm(event) {
+            event.preventDefault();
+            
+            const name = event.target.querySelector('input[type="text"]').value;
+            const phone = event.target.querySelector('input[type="tel"]').value;
+            const course = event.target.querySelector('select').value;
+            const message = event.target.querySelector('textarea').value;
+            
+            const courseNames = {
+                'beginner': 'انگلیسی مبتدی',
+                'intermediate': 'انگلیسی متوسط', 
+                'advanced': 'انگلیسی پیشرفته',
+                'windows': 'آموزش ویندوز',
+                'office': 'آفیس پکیج',
+                'complete': 'بسته کامل'
+            };
+            
+            let whatsappMessage = `سلام، من ${name} هستم.\n`;
+            whatsappMessage += `0093771917275: ${phone}\n`;
+            whatsappMessage += `دوره مورد علاقه: ${courseNames[course] || course}\n`;
+            if (message) {
+                whatsappMessage += `پیام: ${message}\n`;
+            }
+            whatsappMessage += `\nلطفاً اطلاعات بیشتری درباره این دوره ارائه دهید.`;
+            
+            openWhatsApp(whatsappMessage);
+            event.target.reset();
+        }
+
+        // Navigation
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href').substring(1);
+                scrollToSection(targetId);
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.classList.add('shadow-xl');
+            } else {
+                header.classList.remove('shadow-xl');
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97f76c31749ff9d9',t:'MTc1NzkzMTk1My4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
